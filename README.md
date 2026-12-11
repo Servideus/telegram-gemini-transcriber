@@ -37,7 +37,7 @@ Only `/start` is available. There is no user database.
 
 | Variable | Purpose |
 |---|---|
-| `GEMINI_MODELS` | Ordered model list; default `gemini-3.5-transcribe,gemini-3.5-flash-lite,gemini-3.6-flash,gemini-flash-lite-latest` |
+| `GEMINI_MODELS` | Ordered model list; default `gemini-transcribe-1,gemini-3.5-flash-lite,gemini-3.6-flash,gemini-flash-lite-latest` |
 | `REQUEST_TIMEOUT` | Per-request timeout; default 420 seconds |
 | `MAX_FILE_SIZE_MB` | File size ceiling; default 50 MB, with a 20 MB cloud Bot API download limit |
 | `FFMPEG_EXE` | `ffmpeg` from PATH or an executable path |

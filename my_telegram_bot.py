@@ -37,7 +37,7 @@ class Config:
     token: str
     api_key: str
     chat_id: int | None = None
-    models: tuple[str, ...] = ("gemini-3.5-transcribe", "gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-flash-lite-latest")
+    models: tuple[str, ...] = ("gemini-transcribe-1", "gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-flash-lite-latest")
     timeout: int = 420
     max_file_mb: int = 50
     ffmpeg: str = "ffmpeg"
@@ -106,7 +106,7 @@ class Transcriber:
         self.client.close()
 
     async def generate_one(self, uploaded, model):
-        if model == "gemini-3.5-transcribe":
+        if model == "gemini-transcribe-1":
             async with httpx.AsyncClient(timeout=self.config.timeout) as http:
                 response = await http.post(
                     "https://generativelanguage.googleapis.com/v1beta/interactions",

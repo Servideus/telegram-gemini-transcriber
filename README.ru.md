@@ -39,7 +39,7 @@ Copy-Item .env.example .env
 
 | Переменная | Назначение |
 |---|---|
-| `GEMINI_MODELS` | Модели через запятую в порядке приоритета; по умолчанию `gemini-3.5-transcribe,gemini-3.5-flash-lite,gemini-3.6-flash,gemini-flash-lite-latest` |
+| `GEMINI_MODELS` | Модели через запятую в порядке приоритета; по умолчанию `gemini-transcribe-1,gemini-3.5-flash-lite,gemini-3.6-flash,gemini-flash-lite-latest` |
 | `REQUEST_TIMEOUT` | Таймаут одного запроса, по умолчанию 420 секунд |
 | `MAX_FILE_SIZE_MB` | Максимальный размер файла, по умолчанию 50 MB; облачный Telegram ограничивает скачивание 20 MB |
 | `FFMPEG_EXE` | `ffmpeg` из PATH или полный путь к исполняемому файлу |
